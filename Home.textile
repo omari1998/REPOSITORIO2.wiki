@@ -1,0 +1,13 @@
+Welcome to the REPOSITORIO2 wiki!
+TEMA 1 RECURSIVIDAD Fibonacci
+
+Las funciones recursivas son aquellas que se invocan a si mismas en algún momento de su ejecución.
+En análisis de Algoritmos las técnicas recursivas se usan mucho para la solución de Problemas. 
+Esta forma en analisis de Algoritmos es llamada Divide y Venceras.
+Para poder resolver un problema de forma recursiva es necesario saber alguna solucion no recursiva para alguno de los 
+casos mas sencillos. "Usamos la solucion más simple para resolver un problema más complejo."
+Así, todo método recursivo debe tener al menos una sentencia que devuelva un resultado (la solución del caso más sencillo) y las sentencias
+necesarias para acercarse en cada invocación a ese caso.
+La recursión permite programar algoritmos aparentemente complicados con un código simple y claro, ahorrando trabajo al programador.
+A simple vista parece la solución perfecta para muchos problemas, pero hay que tener en cuenta que en ocasiones ralentizará 
+el programa en exceso. Por ejemplo, la función factorial en forma recursiva:
